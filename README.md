@@ -103,3 +103,7 @@ Figures are available in the portfolio case study linked above.
 ![Overall Attendance Trend](assets/overall-attendance-trend.jpg)
 
 <!-- PROJECT-GALLERY-END -->
+
+
+<!-- PORTFOLIO-LINK -->
+[Read the full case study](https://ajwanturki.github.io/projects/bishiri-hr-system.html)
