@@ -81,3 +81,25 @@ Figures are available in the portfolio case study linked above.
 - **Attendance Category Comparison:** The visualization compares the displayed counts of present, delayed, and absent records.
 
 - **Performance Indicator Distribution:** The chart presents the distribution of performance ratings among evaluated clinical staff, enabling comparison within the displayed example data.
+
+<!-- PROJECT-GALLERY-START -->
+
+## Project Gallery
+
+### Attendance Percentage
+
+![Attendance Percentage](assets/attendance-percentage.jpg)
+
+### Clinical Performance Distribution
+
+![Clinical Performance Distribution](assets/clinical-performance-distribution.jpg)
+
+### Coop Main Page
+
+![Coop Main Page](assets/coop-main-page.jpg)
+
+### Overall Attendance Trend
+
+![Overall Attendance Trend](assets/overall-attendance-trend.jpg)
+
+<!-- PROJECT-GALLERY-END -->
